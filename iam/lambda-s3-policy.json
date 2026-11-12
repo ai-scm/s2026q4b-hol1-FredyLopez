@@ -1,0 +1,21 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "ReadSourceCSV",
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject"
+            ],
+            "Resource": "arn:aws:s3:::bld-tseed-workshop-input-semillero-2026-q4-b/sample_users.csv"
+        },
+        {
+            "Sid": "WriteJSONFiles",
+            "Effect": "Allow",
+            "Action": [
+                "s3:PutObject"
+            ],
+            "Resource": "arn:aws:s3:::bld-tseed-workshop-output-semillero-2026-q4-b/fredy_lopez/*"
+        }
+    ]
+}

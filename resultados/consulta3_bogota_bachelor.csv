@@ -1,0 +1,2 @@
+"user_id","name","country","city","role","department","education","age","gender","marital_status","experience_years","skills","languages","hobbies","salary","email","phone"
+"100","Jorge Moreno","Perú","Bogotá","Manager","Data","Bachelor","43","Female","Single","6","R, Unity, Python","Spanish","Gaming, Hiking","33469","jorge.moreno@example.com","+57-3935541942"
