@@ -14,7 +14,7 @@ La solución permite demostrar un flujo básico de procesamiento de datos y los 
 
 El pipeline implementado sigue el siguiente flujo:
 
-![Architecture](./imagenes/hold1-architecture.png)
+![Architecture](./imagenes/hol1-architecture.png)
 
 ### Servicios utilizados
 
